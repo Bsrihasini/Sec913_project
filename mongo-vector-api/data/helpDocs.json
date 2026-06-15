@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "complete-onboarding",
+    "title": "How to complete onboarding",
+    "content": "Open Dashboard to review progress, complete account setup, save your User Profile details, ask one Help Center question, enable Preferences alerts, try the demo apps, then complete each Workflow step.",
+    "category": "onboarding"
+  },
+  {
+    "slug": "configure-profile",
+    "title": "Steps to configure profile",
+    "content": "Open User Profile, enter full name, username, email, phone, delivery notes or preferences, add a profile photo, click Save profile, then return to Workflow and mark the profile configuration step complete.",
+    "category": "profile"
+  },
+  {
+    "slug": "save-profile",
+    "title": "How do I save my profile?",
+    "content": "Go to User Profile, fill all required fields, upload a photo if needed, and click Save profile. The saved details are used for onboarding progress and admin review.",
+    "category": "profile"
+  },
+  {
+    "slug": "enable-notifications",
+    "title": "How do I enable notifications?",
+    "content": "Open Preferences, click Enable alerts, allow browser notification permission, then return to Workflow to complete the preferences requirement.",
+    "category": "preferences"
+  },
+  {
+    "slug": "check-orders",
+    "title": "How to check my orders",
+    "content": "Open the demo app where you placed the order. Check the order panel for product name, quantity, price, delivery address, and order status. Admin users can also review user order activity in Admin Profile.",
+    "category": "orders"
+  }
+]

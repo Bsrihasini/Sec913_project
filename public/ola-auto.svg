@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Ola auto rickshaw demo image">
+  <rect width="600" height="420" fill="#edf2f4"/>
+  <rect x="0" y="300" width="600" height="120" fill="#ccd6dd"/>
+  <path d="M88 294h424l-34-104c-10-31-39-52-72-52H222c-35 0-66 21-79 54L88 294Z" fill="#f7d21e"/>
+  <path d="M168 170h252c23 0 44 15 51 37l21 65H118l38-72c4-17 11-30 12-30Z" fill="#111820"/>
+  <path d="M191 187h94v78H145l31-61c3-8 8-14 15-17Z" fill="#84c7dd"/>
+  <path d="M302 187h111c19 0 35 12 41 30l16 48H302v-78Z" fill="#84c7dd"/>
+  <rect x="80" y="264" width="444" height="50" rx="13" fill="#24a148"/>
+  <rect x="132" y="300" width="332" height="26" fill="#111820"/>
+  <circle cx="168" cy="326" r="48" fill="#111820"/>
+  <circle cx="168" cy="326" r="22" fill="#edf2f4"/>
+  <circle cx="432" cy="326" r="48" fill="#111820"/>
+  <circle cx="432" cy="326" r="22" fill="#edf2f4"/>
+  <rect x="74" y="246" width="38" height="32" rx="8" fill="#f7d21e"/>
+  <rect x="488" y="248" width="38" height="30" rx="8" fill="#f7d21e"/>
+  <rect x="254" y="131" width="96" height="26" rx="13" fill="#24a148"/>
+  <text x="302" y="151" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="900" text-anchor="middle">OLA AUTO</text>
+</svg>
